@@ -4,9 +4,9 @@ import java.util.Scanner;
 
 public class Number_Of_1_Bits 
 {
-	public int hamingweight(int n)
+	public long hamingweight(long n)
 	{
-		int count = 0;
+		long count = 0;
 		while(n != 0)
 		{
 			if(n % 2 == 1)
@@ -22,9 +22,9 @@ public class Number_Of_1_Bits
 	{
 		Scanner sc = new Scanner(System.in);
 		System.out.print("Enter a Number:- ");
-		int n = sc.nextInt();
+		long n = sc.nextLong();
 		Number_Of_1_Bits obj = new Number_Of_1_Bits();
-		int result = obj.hamingweight(n);
+	    long result = obj.hamingweight(n);
 		System.out.println("Number of 1 Bits: " +result);
 		sc.close();
 	}
