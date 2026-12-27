@@ -1,4 +1,4 @@
-5package Leet_code;
+package Leet_code;
 
 import java.util.Stack;
 
